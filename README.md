@@ -1,5 +1,5 @@
-# ADML_project2
-Study different machine learning models on text classification
+# Classifying Movie Reviews Using Various ML models
+Studying different machine learning models on text classification.
 
 # How to import the data
 ```
