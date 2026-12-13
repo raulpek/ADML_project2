@@ -1,4 +1,4 @@
-# Classifying Movie Reviews Using Various ML models
+# Classifying Movie Reviews and Banking Queries Using Various ML Models
 This is a course project for the course Advanced Data Analysis and Machine Learning at LUT University. Different machine learning models for text classification are studied and implemented using the IMDb and Banking77 datasets. This repository serves as the submission space for our code and reports.
 
 # How to import the data
